@@ -31,7 +31,7 @@ I am a third-year Ph.D. student in the [Department of Computer & Information Sci
 [Rahmatollah Beheshti](https://sites.udel.edu/rbi/). My current research is on **bias and fairness in medical large language models**, where I analyze the impact of clinically sensitive attributes and their consequences on clinical fairness. More broadly, I work on AI for
 health equity, clinical decision support, and health informatics.
 
-Before UD, I completed a Master's focusing on AI in Healthcare Initiatives at the University of Florida, and I finished my M.Sc./B.Sc. degrees in Computer Science and Engineering at Jahangirnagar University, Bangladesh.
+Before UD, I completed a Master's in AI in Healthcare Initiatives at the [University of Florida (UF)](https://www.ufl.edu/), and I finished my M.Sc./B.Sc. degrees in Computer Science and Engineering at [Jahangirnagar University (JU)](https://juniv.edu/), Dhaka, Bangladesh.
 
 ---
 ## News
