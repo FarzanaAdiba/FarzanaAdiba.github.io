@@ -34,21 +34,22 @@ health equity, clinical decision support, and health informatics.
 Before UD, I completed a Master's focusing on AI in Healthcare Initiatives at the University of Florida, and I finished my M.Sc./B.Sc. degrees in Computer Science and Engineering at Jahangirnagar University, Bangladesh.
 
 ---
-
-## News
-
-- **Dec 2026** -- Passed my Doctoral Qualifying Exam!!
-- **Dec 2026** -- Paper accepted at the AAAI Conference on Artificial Intelligence (AAAI-27)
-- **Oct 2026** -- Paper accepted in ACM Transactions on Computing for Healthcare ([ACM HEALTH](https://dl.acm.org/doi/10.1145/3861001))
-- **Aug 2026** -- Serving as Reviewer for ML4H Symposium (Machine Learning for Health) 2026.
-- **Jul 2026** -- Served as Program Committee and reviewed **six** papers for the **AAAI 2027** AI for Social Impact track.
-- **Jul 2026** -- Reviewed **Three** papers for the workshop DAIH@3rd Conference on Language Modeling (COLM).
-- **Apr 2026** -- Reviewed **four** papers for Machine Learning for Healthcare (MLHC) 2026.
-- **Jan 2026** -- Preprint: *A Multimodal Data Processing Pipeline for MIMIC-IV Dataset* ([arXiv:2601.11606](https://arxiv.org/abs/2601.11606)).
-- **Jul 2025** -- Preprint: *Tell Me You're Biased Without Telling Me You're Biased* ([arXiv:2507.21176](https://arxiv.org/abs/2507.21176)).
-- **Jun 2025** -- Scoping review on bias and fairness in medical LLMs posted ([OSF](https://doi.org/10.31219/osf.io/fqejh_v1)).
-- **May 2025** -- Passed my Ph.D. Preliminary Exam!!
-- **Sep 2024** -- Started my Ph.D. at the University of Delaware.
+<div class="scroll-box">
+<ul class="news-list">
+    <li><span class="date">Dec 2026</span><span>Passed my Doctoral Qualifying Exam!! 🎉</span></li>
+    <li><span class="date">Dec 2026</span><span>Paper accepted at the <strong>AAAI Conference on Artificial Intelligence (AAAI-27)</strong>.</span></li>
+    <li><span class="date">Oct 2026</span><span>Paper accepted in <strong>ACM Transactions on Computing for Healthcare</strong> (<a href="https://dl.acm.org/doi/10.1145/3861001">ACM Health</a>).</span></li>
+    <li><span class="date">Aug 2026</span><span>Serving as Reviewer for ML4H Symposium (Machine Learning for Health) 2026.</span></li>
+    <li><span class="date">Jul 2026</span><span>Served as Program Committee and reviewed <strong>six</strong> papers for the <strong>AAAI 2027</strong> AI for Social Impact track.</span></li>
+    <li><span class="date">Jul 2026</span><span>Reviewed <strong>three</strong> papers for the workshop DAIH@3rd Conference on Language Modeling (COLM).</span></li>
+    <li><span class="date">Apr 2026</span><span>Reviewed <strong>four</strong> papers for Machine Learning for Healthcare (MLHC) 2026.</span></li>
+    <li><span class="date">Jan 2026</span><span>Preprint: <em>A Multimodal Data Processing Pipeline for MIMIC-IV Dataset</em> (<a href="https://arxiv.org/abs/2601.11606">arXiv:2601.11606</a>).</span></li>
+    <li><span class="date">Jul 2025</span><span>Preprint: <em>Tell Me You're Biased Without Telling Me You're Biased</em> (<a href="https://arxiv.org/abs/2507.21176">arXiv:2507.21176</a>).</span></li>
+    <li><span class="date">Jun 2025</span><span>Scoping review on bias and fairness in medical LLMs posted (<a href="https://doi.org/10.31219/osf.io/fqejh_v1">OSF</a>).</span></li>
+    <li><span class="date">May 2025</span><span>Passed my Ph.D. Preliminary Exam!!</span></li>
+    <li><span class="date">Sep 2024</span><span>Started my Ph.D. at the University of Delaware.</span></li>
+</ul>
+</div>
 
 ---
 
