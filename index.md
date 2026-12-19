@@ -34,6 +34,8 @@ health equity, clinical decision support, and health informatics.
 Before UD, I completed a Master's focusing on AI in Healthcare Initiatives at the University of Florida, and I finished my M.Sc./B.Sc. degrees in Computer Science and Engineering at Jahangirnagar University, Bangladesh.
 
 ---
+## News
+
 <div class="scroll-box">
 <ul class="news-list">
     <li><span class="date">Dec 2026</span><span>Passed my Doctoral Qualifying Exam!! 🎉</span></li>
