@@ -14,7 +14,7 @@
 <div class="intro">
   <img src="assets/images/adiba.jpg" alt="" class="headshot">
   <div class="intro-text">
-    <p class="role">Ph.D. Student · Department of Computer &amp; Information Sciences<br>University of Delaware</p>
+    <p class="role">Ph.D. Candidate · Department of Computer &amp; Information Sciences<br>University of Delaware</p>
     <p class="links">
       <a href="mailto:fadiba@udel.edu"><i class="fa-solid fa-envelope"></i>Email</a>
       <a href="https://scholar.google.com/citations?user=hKT7FvAAAAAJ&hl=en"><i class="fa-solid fa-graduation-cap"></i>Google Scholar</a>
@@ -26,7 +26,7 @@
 </div>
 
 
-I am a Ph.D. Candidate in the [Department of Computer & Information Sciences](https://www.cis.udel.edu/) at the
+I am a third-year Ph.D. student in the [Department of Computer & Information Sciences](https://www.cis.udel.edu/) at the
 [University of Delaware (UD)](https://www.udel.edu/), work in [HealthylAife](https://sites.udel.edu/healthylaife/) advised by Prof.
 [Rahmatollah Beheshti](https://sites.udel.edu/rbi/). My current research is on **bias and fairness in medical large language models**, where I analyze the impact of clinically sensitive attributes and their consequences on clinical fairness. More broadly, I work on AI for
 health equity, clinical decision support, and health informatics.
