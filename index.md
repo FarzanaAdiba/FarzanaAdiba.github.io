@@ -26,7 +26,7 @@
 </div>
 
 
-I am a third-year Ph.D. student in the [Department of Computer & Information Sciences](https://www.cis.udel.edu/) at the
+I am a Ph.D. Candidate in the [Department of Computer & Information Sciences](https://www.cis.udel.edu/) at the
 [University of Delaware (UD)](https://www.udel.edu/), work in [HealthylAife](https://sites.udel.edu/healthylaife/) advised by Prof.
 [Rahmatollah Beheshti](https://sites.udel.edu/rbi/). My current research is on **bias and fairness in medical large language models**, where I analyze the impact of clinically sensitive attributes and their consequences on clinical fairness. More broadly, I work on AI for
 health equity, clinical decision support, and health informatics.
@@ -37,6 +37,8 @@ Before UD, I completed a Master's focusing on AI in Healthcare Initiatives at th
 
 ## News
 
+- **Dec 2026** -- Passed my Doctoral Qualifying Exam!!
+- **Dec 2026** -- Paper accepted at the AAAI Conference on Artificial Intelligence (AAAI-27)
 - **Oct 2026** -- Paper accepted in ACM Transactions on Computing for Healthcare ([ACM HEALTH](https://dl.acm.org/doi/10.1145/3861001))
 - **Aug 2026** -- Serving as Reviewer for ML4H Symposium (Machine Learning for Health) 2026.
 - **Jul 2026** -- Served as Program Committee and reviewed **six** papers for the **AAAI 2027** AI for Social Impact track.
@@ -45,6 +47,7 @@ Before UD, I completed a Master's focusing on AI in Healthcare Initiatives at th
 - **Jan 2026** -- Preprint: *A Multimodal Data Processing Pipeline for MIMIC-IV Dataset* ([arXiv:2601.11606](https://arxiv.org/abs/2601.11606)).
 - **Jul 2025** -- Preprint: *Tell Me You're Biased Without Telling Me You're Biased* ([arXiv:2507.21176](https://arxiv.org/abs/2507.21176)).
 - **Jun 2025** -- Scoping review on bias and fairness in medical LLMs posted ([OSF](https://doi.org/10.31219/osf.io/fqejh_v1)).
+- **May 2025** -- Passed my Ph.D. Preliminary Exam!!
 - **Sep 2024** -- Started my Ph.D. at the University of Delaware.
 
 ---
