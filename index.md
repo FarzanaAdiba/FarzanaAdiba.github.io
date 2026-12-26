@@ -20,7 +20,7 @@
       <a href="https://scholar.google.com/citations?user=hKT7FvAAAAAJ&hl=en"><i class="fa-solid fa-graduation-cap"></i>Google Scholar</a>
       <a href="https://github.com/FarzanaAdiba"><i class="fa-brands fa-github"></i>GitHub</a>
       <a href="https://www.linkedin.com/in/farzana-islam-adiba-19695615a"><i class="fa-brands fa-linkedin"></i>LinkedIn</a>
-      <a href="assets/FarzanaAdiba_CV2026_last.pdf"><i class="fa-solid fa-file-lines"></i>CV</a>
+      <a href="assets/FarzanaAdiba_CV2026_CF (1).pdf"><i class="fa-solid fa-file-lines"></i>CV</a>
     </p>
   </div>
 </div>
