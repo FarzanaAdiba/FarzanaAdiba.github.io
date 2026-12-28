@@ -41,14 +41,14 @@ Before UD, I completed a Master's in AI in Healthcare Initiatives at the [Univer
 
   <div class="topic-card">
     <h4>Bias &amp; Fairness in Medical LLMs</h4>
-    <p>Measuring how clinically sensitive attributes such as race and sex change model behavior, using counterfactual evaluation and knowledge-graph-grounded probing.</p>
-    <div class="tags"><span>Counterfactual evaluation</span><span>Benchmarks</span><span>LLM-as-judge</span></div>
+    <p>Measuring how clinically sensitive attributes change model behavior, using red-teaming approaches.</p>
+    <div class="tags"><span>Counterfactual evaluation</span><span>Red-teaming</span><span>LLM-as-judge</span></div>
   </div>
 
   <div class="topic-card">
     <h4>Mechanistic Interpretability</h4>
-    <p>Localizing where demographic disparities are computed inside a model, then intervening on those components directly.</p>
-    <div class="tags"><span>Causal mediation</span><span>Activation patching</span><span>Attention heads</span></div>
+    <p>Localizing where demographic disparities are computed inside a model.</p>
+    <div class="tags"><span>Causal Analysis</span><span>Activation patching</span><span>Internal mechanisms</span></div>
   </div>
 
   <div class="topic-card">
