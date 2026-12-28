@@ -4,6 +4,7 @@
   <a href="#news">News</a>
   <a href="#publications">Publications</a>
   <a href="#education">Education</a>
+  <a href="#research">Research</a>
   <a href="#service">Service</a>
   <a href="#teaching">Teaching</a>
   <a href="#awards">Awards</a>
@@ -32,6 +33,37 @@ I am a third-year Ph.D. student in the [Department of Computer & Information Sci
 health equity, clinical decision support, and health informatics.
 
 Before UD, I completed a Master's in AI in Healthcare Initiatives at the [University of Florida (UF)](https://www.ufl.edu/), and I finished my M.Sc./B.Sc. degrees in Computer Science and Engineering at [Jahangirnagar University (JU)](https://juniv.edu/), Dhaka, Bangladesh.
+
+---
+## Research
+
+<div class="topic-grid">
+
+  <div class="topic-card">
+    <h4>Bias &amp; Fairness in Medical LLMs</h4>
+    <p>Measuring how clinically sensitive attributes such as race and sex change model behavior, using counterfactual evaluation and knowledge-graph-grounded probing.</p>
+    <div class="tags"><span>Counterfactual evaluation</span><span>Benchmarks</span><span>LLM-as-judge</span></div>
+  </div>
+
+  <div class="topic-card">
+    <h4>Mechanistic Interpretability</h4>
+    <p>Localizing where demographic disparities are computed inside a model, then intervening on those components directly.</p>
+    <div class="tags"><span>Causal mediation</span><span>Activation patching</span><span>Attention heads</span></div>
+  </div>
+
+  <div class="topic-card">
+    <h4>AI for Health Equity</h4>
+    <p>Making clinical decision support fairer and safer for the patients it currently serves worst.</p>
+    <div class="tags"><span>Clinical decision support</span><span>Health informatics</span></div>
+  </div>
+
+  <div class="topic-card">
+    <h4>Clinical NLP &amp; EHR Pipelines</h4>
+    <p>Reproducible data infrastructure for clinical ML, including multimodal MIMIC-IV preprocessing.</p>
+    <div class="tags"><span>MIMIC-IV</span><span>Clinical NLP</span><span>Open-source tools</span></div>
+  </div>
+
+</div>
 
 ---
 ## News
