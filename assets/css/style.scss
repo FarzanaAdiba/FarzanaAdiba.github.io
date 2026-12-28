@@ -212,3 +212,46 @@ html { scroll-behavior: smooth; }
 @media (max-width: 600px) {
   .news-list li { grid-template-columns: 1fr; gap: 0.1rem; }
 }
+.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 1.2rem 0 2rem;
+}
+
+.topic-card {
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--link);
+  border-radius: 6px;
+  padding: 1rem 1.1rem;
+  background: var(--bg);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.topic-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.topic-card h4 {
+  margin: 0 0 0.45rem;
+  font-size: 0.98rem;
+  color: var(--heading);
+}
+
+.topic-card p {
+  margin: 0 0 0.7rem;
+  font-size: 0.87rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.tags { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+
+.tags span {
+  font-size: 0.72rem;
+  padding: 0.12rem 0.55rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+}
