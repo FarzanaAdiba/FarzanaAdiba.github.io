@@ -157,3 +157,7 @@ Before UD, I completed a Master's in AI in Healthcare Initiatives at the [Univer
 ---
 ## Misc
 **Books.** My reading list at [Goodreads](https://www.goodreads.com/user/show/53268366-adiba-farzana)
+
+
+<script data-goatcounter="https://farzanaadiba.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
