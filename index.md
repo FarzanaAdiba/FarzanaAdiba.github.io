@@ -161,3 +161,4 @@ Before UD, I completed a Master's in AI in Healthcare Initiatives at the [Univer
 
 <script data-goatcounter="https://farzanaadiba.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+<p class="copyright">© 2026 Farzana Adiba. All rights reserved.</p>
